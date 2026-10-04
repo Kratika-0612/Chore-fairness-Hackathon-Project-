@@ -118,7 +118,7 @@ Weights can be adjusted in the `CHORE_WEIGHTS` map inside [`src/main.js`](src/ma
 
 | Name | Contributions | GitHub |
 |---|---|---|
-| Kratika Srivastava | Project structure setup, UI/UX setup, `logic.js` file setup | [@Kratika-0612](https://github.com/Kratika-0612) |
+| Kratika Srivastava | Project structure setup, UI/UX creation, `logic.js` file setup | [@Kratika-0612](https://github.com/Kratika-0612) |
 | Anuj Dixit | Appwrite setup, UI/UX fixes, and bug fixing | [@08-anujdixit](https://github.com/08-anujdixit) |
 
 ## License
