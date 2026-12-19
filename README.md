@@ -2,6 +2,9 @@
 
 A lightweight web app for two people to track household chores fairly. Tap what you did, and the app keeps a running, effort-weighted tally for the week — no spreadsheets, no guilt trips.
 
+## Live-Demo
+[Chore Fairness Working demo](chore-fairness.vercel.app)
+
 ## Features
 
 - **Effort-weighted logging** — each chore carries a weight (1–5) so a deep bathroom clean counts more than taking out the trash.
